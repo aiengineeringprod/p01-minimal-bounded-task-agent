@@ -1,0 +1,250 @@
+{
+  "version": 1,
+  "timestamp": "2026-12-03T08:20:48.400985+00:00",
+  "environment": "macOS-27.2.1-arm64-arm-64bit",
+  "provider": "fixture",
+  "workload": {
+    "concurrency": 4,
+    "requests": 32,
+    "poll_interval_seconds": 0.02,
+    "targets": [
+      9,
+      17,
+      23,
+      31
+    ],
+    "repeats_per_mode_target": 4
+  },
+  "measurement": "Client HTTP submission-to-terminal latency, including polling overhead",
+  "p50_seconds": 0.15463514596922323,
+  "p95_seconds": 0.3808591546723619,
+  "p99_seconds": 0.4083704510575626,
+  "throughput_per_second": 21.06879587728157,
+  "completed": 32,
+  "results": [
+    {
+      "mode": "workflow",
+      "target": 9,
+      "seconds": 0.172877834062092,
+      "status": "completed",
+      "steps": 8
+    },
+    {
+      "mode": "workflow",
+      "target": 17,
+      "seconds": 0.22995304106734693,
+      "status": "completed",
+      "steps": 16
+    },
+    {
+      "mode": "workflow",
+      "target": 23,
+      "seconds": 0.3432477080496028,
+      "status": "completed",
+      "steps": 22
+    },
+    {
+      "mode": "workflow",
+      "target": 31,
+      "seconds": 0.41356912499759346,
+      "status": "completed",
+      "steps": 30
+    },
+    {
+      "mode": "agent",
+      "target": 9,
+      "seconds": 0.07982458302285522,
+      "status": "completed",
+      "steps": 4
+    },
+    {
+      "mode": "agent",
+      "target": 17,
+      "seconds": 0.09520583297125995,
+      "status": "completed",
+      "steps": 5
+    },
+    {
+      "mode": "agent",
+      "target": 23,
+      "seconds": 0.16223154205363244,
+      "status": "completed",
+      "steps": 11
+    },
+    {
+      "mode": "agent",
+      "target": 31,
+      "seconds": 0.09713274997193366,
+      "status": "completed",
+      "steps": 6
+    },
+    {
+      "mode": "workflow",
+      "target": 9,
+      "seconds": 0.12833258300088346,
+      "status": "completed",
+      "steps": 8
+    },
+    {
+      "mode": "workflow",
+      "target": 17,
+      "seconds": 0.2467810830567032,
+      "status": "completed",
+      "steps": 16
+    },
+    {
+      "mode": "workflow",
+      "target": 23,
+      "seconds": 0.30353199993260205,
+      "status": "completed",
+      "steps": 22
+    },
+    {
+      "mode": "workflow",
+      "target": 31,
+      "seconds": 0.39679920906201005,
+      "status": "completed",
+      "steps": 30
+    },
+    {
+      "mode": "agent",
+      "target": 9,
+      "seconds": 0.06933579198084772,
+      "status": "completed",
+      "steps": 4
+    },
+    {
+      "mode": "agent",
+      "target": 17,
+      "seconds": 0.10570904205087572,
+      "status": "completed",
+      "steps": 5
+    },
+    {
+      "mode": "agent",
+      "target": 23,
+      "seconds": 0.1517347500193864,
+      "status": "completed",
+      "steps": 11
+    },
+    {
+      "mode": "agent",
+      "target": 31,
+      "seconds": 0.09500075003597885,
+      "status": "completed",
+      "steps": 6
+    },
+    {
+      "mode": "workflow",
+      "target": 9,
+      "seconds": 0.10198254196438938,
+      "status": "completed",
+      "steps": 8
+    },
+    {
+      "mode": "workflow",
+      "target": 17,
+      "seconds": 0.21198083402123302,
+      "status": "completed",
+      "steps": 16
+    },
+    {
+      "mode": "workflow",
+      "target": 23,
+      "seconds": 0.27501658303663135,
+      "status": "completed",
+      "steps": 22
+    },
+    {
+      "mode": "workflow",
+      "target": 31,
+      "seconds": 0.3678172919899225,
+      "status": "completed",
+      "steps": 30
+    },
+    {
+      "mode": "agent",
+      "target": 9,
+      "seconds": 0.06900399993173778,
+      "status": "completed",
+      "steps": 4
+    },
+    {
+      "mode": "agent",
+      "target": 17,
+      "seconds": 0.09903966705314815,
+      "status": "completed",
+      "steps": 5
+    },
+    {
+      "mode": "agent",
+      "target": 23,
+      "seconds": 0.15857166599016637,
+      "status": "completed",
+      "steps": 11
+    },
+    {
+      "mode": "agent",
+      "target": 31,
+      "seconds": 0.09177512500900775,
+      "status": "completed",
+      "steps": 6
+    },
+    {
+      "mode": "workflow",
+      "target": 9,
+      "seconds": 0.13720537500921637,
+      "status": "completed",
+      "steps": 8
+    },
+    {
+      "mode": "workflow",
+      "target": 17,
+      "seconds": 0.23527099995408207,
+      "status": "completed",
+      "steps": 16
+    },
+    {
+      "mode": "workflow",
+      "target": 23,
+      "seconds": 0.32158629107289016,
+      "status": "completed",
+      "steps": 22
+    },
+    {
+      "mode": "workflow",
+      "target": 31,
+      "seconds": 0.32756220805458724,
+      "status": "completed",
+      "steps": 30
+    },
+    {
+      "mode": "agent",
+      "target": 9,
+      "seconds": 0.0954277910059318,
+      "status": "completed",
+      "steps": 4
+    },
+    {
+      "mode": "agent",
+      "target": 17,
+      "seconds": 0.09672966692596674,
+      "status": "completed",
+      "steps": 5
+    },
+    {
+      "mode": "agent",
+      "target": 23,
+      "seconds": 0.15753554191906005,
+      "status": "completed",
+      "steps": 11
+    },
+    {
+      "mode": "agent",
+      "target": 31,
+      "seconds": 0.09164962498471141,
+      "status": "completed",
+      "steps": 6
+    }
+  ]
+}
