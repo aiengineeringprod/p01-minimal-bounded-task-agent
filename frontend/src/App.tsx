@@ -8,10 +8,12 @@ import {
 import type { LucideIcon } from "lucide-react";
 import Knowledge, { Architecture } from "./Knowledge";
 import Quiz from "./Quiz";
+import BookLink from "./BookLink";
+import { QrCode } from "lucide-react";
 import { isActive } from "./types";
 import type { ApiOperation, Session, Task } from "./types";
 
-const knowledgePages = ["About this Project", "Code Explained", "Term Glossary", "Tools & Frameworks"];
+const knowledgePages = ["About this Project", "From the Book", "Code Explained", "Term Glossary", "Tools & Frameworks"];
 const formatStatus = (status: string) => status.replaceAll("_", " ");
 
 function Badge({ status }: { status: string }) {
@@ -165,7 +167,7 @@ export default function App() {
         <span className="nav-label">WORKSPACE</span>
         {nav("Agent Lab", FlaskConical)}{nav("Run History", Activity)}{nav("API Explorer", Braces)}
         <span className="nav-label knowledge-label"><BookOpen size={13} /> KNOWLEDGE BASE</span>
-        {knowledgePages.map((label, index) => nav(label, [Info, Code2, BookOpen, Layers][index], true))}
+        {knowledgePages.map((label, index) => nav(label, [Info, QrCode, Code2, BookOpen, Layers][index], true))}
       </nav>
       <div className="sidebar-bottom">
         {nav("Check My Understanding", CircleHelp)}
@@ -258,6 +260,7 @@ export default function App() {
             <p><b>422</b> VALIDATION_FAILED</p><p><b>429</b> CAPACITY_EXHAUSTED</p><p><b>503</b> DATABASE_UNAVAILABLE</p></article></div>
         </section>}
         {knowledgePages.includes(page) && <Knowledge page={page} module={module} setModule={setModule} source={source} />}
+        {page === "From the Book" && <BookLink />}
         {page === "Check My Understanding" && <Quiz />}
         <footer><span>P01 / Minimal Bounded Task Agent</span><span>Learning project. Explicit limits. No production certification.</span></footer>
       </main>
