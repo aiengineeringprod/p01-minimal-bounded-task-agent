@@ -4,10 +4,11 @@ A standalone learning project comparing a deterministic workflow with a
 policy-gated agent. Python/FastAPI + React/TypeScript + PostgreSQL/pgvector,
 orchestrated with LangGraph and an optional LangChain/Azure OpenAI adapter.
 
-**Implementation:** P01 only. P02-P50 remain separate, unimplemented PRDs.
-**Verification:** native PostgreSQL, backend tests, UI tests, production build,
-browser flow and Bicep compilation verified. Docker Compose configuration
-validates, but **container startup was blocked by the local Docker Desktop engine**.
+**Implementation:** P01 is standalone; the other 49 implementations are separate projects.
+**Verification:** fresh Docker Compose configuration, image builds, backend and UI
+tests, service readiness, HTTP contracts and browser checks are recorded in the
+[portfolio registry](../project-status.json). Earlier native PostgreSQL and Bicep
+compilation results remain historical evidence in [the verification report](docs/verification.md).
 Live Azure inference and cloud deployment have not been performed.
 
 ![Working agent lab with completed workflow and agent](docs/screenshots/agent-lab.png)
@@ -208,3 +209,27 @@ retention automation and production HA are explicitly deferred. Token guards are
 not billing guarantees. Monetary cost, live Azure reliability and cloud network
 policy require deployment-specific verification. Default API keys are local
 development credentials; add identity-aware ingress before internet exposure.
+
+<!-- COMPOSE_CI:START -->
+## Portable Compose CI
+
+The [Compose CI workflow](.github/workflows/compose-ci.yml) runs on pull requests,
+pushes to `main`/`master`, and manual dispatch. It builds images, executes backend
+and frontend tests, starts a fresh fixture stack, and checks readiness, OpenAPI
+and Swagger through the UI proxy.
+This reference project also runs Playwright scenarios; install frontend dependencies and Chromium before running locally.
+
+Run the same checks from this project directory:
+
+```bash
+python3 .github/scripts/compose_ci.py --project-id p01 --browser
+```
+
+CI generates temporary credentials from `.env.example`; it does not read or
+overwrite your `.env`. It removes only its own temporary Compose stack and volumes.
+Safe summaries, redacted logs and available browser screenshots are written to
+`ci-artifacts/` (git-ignored). No Azure credentials or paid model calls are required.
+
+Workflow presence/configuration validation is not a hosted CI success claim,
+live Azure verification or production certification.
+<!-- COMPOSE_CI:END -->
