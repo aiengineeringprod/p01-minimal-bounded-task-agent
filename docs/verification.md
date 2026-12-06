@@ -1,5 +1,14 @@
 # Verification evidence
 
+## Committed-checkout reproduction (2026-12-06)
+
+A [fresh local committed clone](../../../quality/clean-checkout-checks/20261206T073952Z-efda9f/p01/results.json)
+passed **34 backend, 2 frontend and 1 browser tests**, with zero skips.
+The checkout matched the recorded release fingerprint, installed locked frontend
+dependencies without copying local caches or `.env`, and remained clean after
+fixture CI. Owned Compose resources and the temporary checkout were removed.
+This is not remote-fetch, hosted Actions, cold-cache or live Azure evidence.
+
 Recorded on 2026-12-03, macOS 27.2.1 / Apple Silicon.
 
 ## Verified
